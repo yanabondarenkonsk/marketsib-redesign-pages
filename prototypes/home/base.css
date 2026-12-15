@@ -1,0 +1,23 @@
+body { padding-bottom: 82px; }
+.concept-page { --concept-paper: #f6f8fc; }
+.proto-header { min-height: 100px; gap: 32px; }
+.proto-header .main-nav { margin-left: auto; margin-right: auto; }
+.proto-contact { display: inline-flex; min-height: 46px; gap: 20px; align-items: center; padding: 10px 16px; border: 1px solid var(--brand-blue); color: var(--brand-blue); font-size: 13px; font-weight: 600; }
+.proto-contact svg { width: 18px; height: 18px; }
+.proto-contact:hover { background: var(--soft-blue); }
+.concept-button { display: inline-flex; align-items: center; justify-content: space-between; gap: 24px; min-height: 56px; padding: 8px 8px 8px 22px; background: var(--brand-blue); color: #fff; font-size: 14px; font-weight: 600; border: 0; }
+.concept-button > span { width: 40px; height: 40px; display: grid; place-items: center; background: var(--brand-red); }
+.concept-button svg { width: 20px; height: 20px; }
+.concept-button:hover { background: var(--brand-blue-hover); }
+.concept-note { display: flex; justify-content: space-between; gap: 40px; padding-block: 26px; font-size: 11px; color: var(--secondary); }
+.concept-note p { max-width: 77ch; }
+.concept-note a { display: inline-flex; gap: 14px; align-items: center; color: var(--brand-blue); white-space: nowrap; }
+.concept-note svg { width: 16px; height: 16px; }
+@media (max-width: 760px) {
+  .proto-header { min-height: 120px; gap: 12px 18px; }
+  .proto-contact { grid-column: 2; grid-row: 1; min-height: 44px; padding: 8px 12px; gap: 10px; font-size: 11px; }
+  .proto-header .main-nav { margin: 0; gap: 24px; }
+  .concept-button { font-size: 13px; padding-left: 18px; }
+  .concept-note { display: block; }
+  .concept-note a { min-height: 44px; margin-top: 12px; }
+}

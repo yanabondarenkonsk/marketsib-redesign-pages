@@ -1,0 +1,56 @@
+.catalog-hero { padding-block: 54px 58px; }
+.catalog-heading { display: flex; align-items: flex-end; justify-content: space-between; gap: 48px; margin-bottom: 34px; }
+.catalog-heading h1 { font-size: clamp(48px, 4.8vw, 68px); max-width: 16ch; line-height: 1.08; font-weight: 500; }
+.catalog-heading h1 span { color: var(--brand-blue); }
+.catalog-heading > p { width: 320px; max-width: 36%; padding-bottom: 4px; font-size: 14px; line-height: 1.8; color: var(--secondary); }
+.catalog-tools { display: flex; justify-content: space-between; align-items: center; gap: 20px; padding-top: 24px; border-top: 1px solid var(--line); }
+.catalog-filters { display: flex; flex-wrap: wrap; gap: 8px; }
+.catalog-filters button { min-height: 44px; padding: 10px 15px; border: 1px solid var(--line); border-radius: 0; background: transparent; color: var(--ink); font-size: 12px; font-weight: 500; }
+.catalog-filters button[aria-pressed="true"] { background: var(--brand-blue); border-color: var(--brand-blue); color: #fff; }
+.catalog-filters button:hover { border-color: var(--brand-blue); }
+.decor-search { width: 300px; min-width: 220px; display: flex; align-items: center; gap: 12px; min-height: 48px; border-bottom: 1px solid var(--brand-blue); background: #fff; padding: 0 12px; color: var(--brand-blue); }
+.decor-search input { font: inherit; font-size: 14px; border: 0; outline: 0; background: transparent; min-width: 0; width: 100%; color: var(--ink); caret-color: var(--brand-blue); }
+.decor-search input::placeholder { color: var(--secondary); opacity: 1; }
+.decor-search:focus-within { outline: 3px solid var(--brand-blue); outline-offset: 3px; }
+.decor-search svg { width: 19px; height: 19px; }
+.decor-result-count { margin-block: 20px 14px; font-size: 11px; color: var(--secondary); }
+.decor-results { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 24px; }
+.decor-card { display: block; min-width: 0; }
+.decor-picture { height: 238px; overflow: clip; background: var(--soft-blue); }
+.decor-picture img { width: 100%; height: 100%; object-fit: cover; transition: transform 220ms ease-out; }
+.decor-card:hover .decor-picture img { transform: scale(1.025); }
+.decor-caption { display: flex; align-items: center; justify-content: space-between; gap: 12px; margin-top: 16px; }
+.decor-caption h2 { font-size: 25px; line-height: 1.3; font-weight: 550; }
+.decor-caption p { font-size: 11px; color: var(--secondary); margin-top: 5px; }
+.decor-arrow { display: grid; place-items: center; width: 36px; height: 36px; flex-shrink: 0; color: var(--brand-blue); }
+.decor-arrow svg { width: 21px; height: 21px; }
+.decor-empty { min-height: 240px; padding: 40px 0; }
+.decor-empty h2 { font-size: 28px; }
+.decor-empty p { margin-block: 12px 24px; font-size: 14px; color: var(--secondary); }
+.decor-empty button { padding: 14px 20px; }
+.catalog-footnote { display: flex; justify-content: space-between; align-items: center; gap: 30px; margin-top: 28px; }
+.catalog-footnote p { max-width: 70ch; font-size: 10px; color: var(--secondary); }
+.catalog-footnote a { display: inline-flex; min-height: 44px; align-items: center; gap: 12px; color: var(--brand-blue); font-size: 12px; white-space: nowrap; }
+.catalog-footnote svg { width: 16px; height: 16px; }
+@media (max-width: 1100px) {
+  .catalog-tools { align-items: flex-start; flex-wrap: wrap; }
+  .decor-search { flex: 1; min-width: 240px; }
+  .decor-picture { height: 205px; }
+  .decor-caption h2 { font-size: 22px; }
+}
+@media (max-width: 760px) {
+  .catalog-hero { padding-block: 32px 38px; }
+  .catalog-heading { display: block; margin-bottom: 26px; }
+  .catalog-heading h1 { font-size: clamp(39px, 10.5vw, 56px); }
+  .catalog-heading > p { width: auto; max-width: 38ch; margin-top: 18px; font-size: 13px; }
+  .catalog-tools { flex-direction: column-reverse; gap: 18px; padding-top: 18px; }
+  .decor-search { width: 100%; min-width: 0; flex: none; }
+  .decor-search input { font-size: 16px; }
+  .catalog-filters { gap: 7px; }
+  .catalog-filters button { font-size: 11px; padding: 10px 12px; }
+  .decor-results { grid-template-columns: 1fr; gap: 28px; }
+  .decor-picture { height: 235px; }
+  .decor-caption h2 { font-size: 25px; }
+  .catalog-footnote { display: block; margin-top: 22px; }
+  .catalog-footnote a { margin-top: 12px; }
+}

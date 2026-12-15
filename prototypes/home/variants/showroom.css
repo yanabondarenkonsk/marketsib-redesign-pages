@@ -1,0 +1,28 @@
+.showroom-scene { position: relative; isolation: isolate; overflow: clip; min-height: 640px; background: #e8e4dd; }
+.showroom-image { position: absolute; z-index: -2; inset: 0; width: 100%; height: 100%; object-fit: cover; object-position: center; }
+.showroom-veil { position: absolute; z-index: -1; inset: 0; background: linear-gradient(90deg, rgb(250 249 246 / 95%), rgb(250 249 246 / 83%) 24%, rgb(250 249 246 / 0%) 59%); }
+.showroom-content { padding-top: 78px; padding-bottom: 80px; }
+.showroom-content h1 { font-size: clamp(58px, 6.1vw, 88px); line-height: 1.06; max-width: 710px; font-weight: 500; color: var(--ink); letter-spacing: -.04em; }
+.showroom-content > p { margin-top: 26px; font-size: 16px; line-height: 1.8; max-width: 43ch; color: #354c69; }
+.showroom-actions { display: flex; flex-direction: column; align-items: flex-start; gap: 20px; margin-top: 32px; }
+.showroom-secondary { display: inline-flex; min-height: 44px; align-items: center; gap: 16px; font-size: 13px; color: var(--ink); }
+.showroom-secondary:hover { text-decoration: underline; }
+.showroom-secondary svg { width: 17px; height: 17px; }
+.showroom-disclosure { position: absolute; right: 24px; bottom: 20px; max-width: calc(100% - 40px); padding: 6px 10px; background: #fff; color: #354c69; font-size: 10px; }
+.showroom-proof { min-height: 82px; display: flex; align-items: center; justify-content: space-between; gap: 24px; color: var(--brand-blue); font-size: 13px; }
+@media (max-width: 1100px) {
+  .showroom-content h1 { font-size: 68px; max-width: 590px; }
+  .showroom-scene { min-height: 610px; }
+}
+@media (max-width: 760px) {
+  .showroom-scene { min-height: 740px; display: flex; align-items: flex-start; background: #f1eee8; }
+  .showroom-image { object-position: 70% bottom; height: 55%; top: auto; }
+  .showroom-veil { background: linear-gradient(180deg, #f8f6f2 0%, #f8f6f2 43%, rgb(248 246 242 / 0%) 64%); }
+  .showroom-content { padding-top: 36px; padding-bottom: 28px; }
+  .showroom-content h1 { font-size: clamp(38px, 10.6vw, 57px); max-width: 630px; }
+  .showroom-content > p { font-size: 13px; margin-top: 18px; }
+  .showroom-actions { gap: 8px; margin-top: 22px; }
+  .showroom-secondary { font-size: 12px; }
+  .showroom-disclosure { right: 16px; bottom: 14px; font-size: 9px; }
+  .showroom-proof { min-height: 104px; flex-wrap: wrap; justify-content: flex-start; gap: 10px 20px; padding-block: 18px; font-size: 11px; }
+}
